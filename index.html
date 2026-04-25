@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dịch vụ xe chở hàng</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background: #0d6efd;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero {
+            background: url('./main-img.jpg') no-repeat center/cover;
+            color: white;
+            padding: 230px 20px;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 40px;
+        }
+
+        .btn {
+            background: #ffd60a;
+            color: black;
+            padding: 15px 30px;
+            font-size: 18px;
+            border: none;
+            cursor: pointer;
+            border-radius: 6px;
+        }
+
+        .section {
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .features {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            flex: 1 1 30%;
+            background: #f5f5f5;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 15px;
+            padding: 20px 20px;
+        }
+
+        .gallery img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .cta {
+            background: #2b2d42;
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        footer {
+            text-align: center;
+            background: #000;
+            color: white;
+            padding: 15px;
+        }
+
+        @media(max-width:768px){
+            .hero h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>DỊCH VỤ XE CHỞ HÀNG 24/7</h2>
+    <p>Nhanh chóng - Giá tốt - Có mặt ngay</p>
+</header>
+
+
+<section class="hero">
+    <h1>Giải pháp vận chuyển hàng hóa chuyên nghiệp</h1>
+    <p>Đáp ứng mọi nhu cầu vận chuyển của bạn 24/7</p>
+</section>
+
+<section class="section">
+    <h2>Vì sao chọn chúng tôi?</h2>
+    <div class="features">
+        <div class="card">
+            <h3>🚚 Xe rộng - sạch</h3>
+            <p>Xe Ford Transit chuyên dụng, chở được nhiều loại hàng.</p>
+        </div>
+        <div class="card">
+            <h3>⚡ Giao nhanh</h3>
+            <p>Có mặt ngay trong 15-30 phút khu vực nội thành.</p>
+        </div>
+        <div class="card">
+            <h3>💰 Giá hợp lý</h3>
+            <p>Báo giá rõ ràng, không phát sinh.</p>
+        </div>
+        <div class="card">
+            <h3>🔒 An toàn</h3>
+            <p>Đảm bảo hàng hóa nguyên vẹn.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Hình ảnh thực tế</h2>
+    <div class="gallery">
+        <img src="./front.jpeg" alt="Xe phía trước">
+        <img src="./back.jpeg" alt="Xe phía sau">
+        <img src="./side.jpeg" alt="Xe bên hông">
+    </div>
+</section>
+
+<section class="cta">
+    <h2>Cần xe ngay? Gọi liền!</h2>
+    <p>Phục vụ 24/7 - Không ngại xa</p>
+    <a class="btn" href="tel:0969018808">📞 0969 018 808</a>
+</section>
+
+<footer>
+    <p>© 2026 Dịch vụ vận chuyển | Hotline: 0969 018 808</p>
+</footer>
+
+</body>
+</html>
